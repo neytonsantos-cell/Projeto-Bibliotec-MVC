@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Projeto Bibliotec MVC tarde")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1228d2cd883275eed0004f09d51ae1d1a9bcf1a3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e17a70083f649aa7e1536931ff34282fb65de943")]
 [assembly: System.Reflection.AssemblyProductAttribute("Projeto Bibliotec MVC tarde")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Projeto Bibliotec MVC tarde")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

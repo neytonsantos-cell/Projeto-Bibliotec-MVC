@@ -451,7 +451,6 @@ C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\
 C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\y2yjmemsbt-{0}-f601x6biu6-f601x6biu6.gz
 C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\0u38ymnuio-{0}-4c46bhnowa-4c46bhnowa.gz
 C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\46b2e8ks3d-{0}-m208mdywpp-m208mdywpp.gz
-C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\ie0831wl9l-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\njxr29iosz-{0}-c16azd29hi-c16azd29hi.gz
 C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\d7f0eov8ej-{0}-y6rg4b3x6v-y6rg4b3x6v.gz
 C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\ft8zahocp5-{0}-sadu123dgb-sadu123dgb.gz
@@ -486,3 +485,5 @@ C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\
 C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.pdb
 C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.genruntimeconfig.cache
 C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\ref\Projeto Bibliotec MVC tarde.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\emebqzho89-{0}-59qmy2arsj-59qmy2arsj.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\ie0831wl9l-{0}-mfdl3efqdx-mfdl3efqdx.gz

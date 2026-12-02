@@ -201,4 +201,61 @@ public class UsuarioController : Controller
         TempData["Sucesso"] = "Usuário cadastrado com sucesso!";
         return RedirectToAction("Index");
     }
+
+    [HttpGet]
+    public async Task<IActionResult> Index(string? busca, int? idCurso, string? tipoUsuario, bool? excluido)
+    {
+        // Cria a consulta dos usuários e seus relacionamentos (JOIN)
+        var consulta = _context.Usuario.Include(u => u.Aluno).
+                                            // ThenInclude: carrega um relacionamento direto da entidade incluida anteriormente (Aluno)
+                                            ThenInclude(a => a!.IdCursoNavigation)
+                                        .Include(u => u.Administrador)
+                                        //AsQueryable(): Permite  construir a consulta antes de executá-la
+                                        .AsQueryable();
+        if (!string.IsNullOrWhiteSpace(busca))
+        {
+            consulta = consulta.Where(u =>
+                u.Nome.Contains(busca) ||
+                u.Email.Contains(busca) ||
+                (u.Aluno != null &&
+                    u.Aluno.IdAlunoNavigation.Nome.Contains(busca))
+                );
+        }
+        if (idCurso.HasValue)
+        {
+            consulta = consulta.Where(u =>
+                u.Aluno != null &&
+                u.Aluno.IdCurso == idCurso.Value
+            );
+        }
+        if (tipoUsuario == "Aluno")
+        {
+            consulta = consulta.Where(u =>
+                u.Aluno != null
+            );
+        }
+        else if (tipoUsuario == "Administrador")
+        {
+            consulta = consulta.Where(u =>
+                u.Administrador != null
+            );
+        }
+        if (excluido.HasValue)
+        {
+            consulta = consulta.Where(u =>
+                u.Excluido == excluido.Value
+            );
+        }
+        await CarregarCursos();
+        ViewBag.Busca = busca;
+        ViewBag.IdCurso = idCurso;
+        ViewBag.TipoUsuario = tipoUsuario;
+        ViewBag.Excluido = excluido;
+        // Executa a consulta e ordena por nome
+        var usuarios = await consulta
+            .OrderBy(u => u.Nome)
+            .ToListAsync();
+        return View(usuarios);
+        
+    }
 }
