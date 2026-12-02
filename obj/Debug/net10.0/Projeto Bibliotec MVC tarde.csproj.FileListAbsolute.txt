@@ -242,3 +242,247 @@ C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compresse
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\qy2e7xnhdc-{0}-ko3daj774z-ko3daj774z.gz
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\2hbtvpr5ci-{0}-j7hahvgyzd-j7hahvgyzd.gz
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\k3629ov4zw-{0}-9p1l5ok7ze-9p1l5ok7ze.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\Microsoft.Build.Locator.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\Microsoft.IO.Redist.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\Newtonsoft.Json.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\System.Buffers.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\System.Collections.Immutable.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\System.CommandLine.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\System.Memory.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\System.Numerics.Vectors.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\System.Threading.Tasks.Extensions.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\cs\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\de\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\es\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\fr\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\it\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\ja\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\ko\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\pl\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\pt-BR\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\ru\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\tr\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\zh-Hans\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-net472\zh-Hant\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\Microsoft.Build.Locator.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll.config
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\Newtonsoft.Json.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\System.Collections.Immutable.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\System.CommandLine.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\cs\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\de\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\es\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\fr\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\it\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\ja\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\ko\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\pl\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\pt-BR\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\ru\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\tr\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\zh-Hans\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\BuildHost-netcore\zh-Hant\System.CommandLine.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\appsettings.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Projeto Bibliotec MVC tarde.staticwebassets.runtime.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Projeto Bibliotec MVC tarde.staticwebassets.endpoints.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Projeto Bibliotec MVC tarde.exe
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Projeto Bibliotec MVC tarde.deps.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Projeto Bibliotec MVC tarde.runtimeconfig.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Projeto Bibliotec MVC tarde.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Projeto Bibliotec MVC tarde.pdb
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\DotNetEnv.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Humanizer.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.Build.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\Superpower.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.Formats.Nrbf.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.Resources.Extensions.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.csproj.AssemblyReference.cache
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.AssemblyInfoInputs.cache
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.AssemblyInfo.cs
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.csproj.CoreCompileInputs.cache
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.RazorAssemblyInfo.cache
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.RazorAssemblyInfo.cs
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.sourcelink.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\scopedcss\bundle\Projeto Bibliotec MVC tarde.styles.css
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\qy2e7xnhdc-{0}-ko3daj774z-ko3daj774z.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\y2yjmemsbt-{0}-f601x6biu6-f601x6biu6.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\0u38ymnuio-{0}-4c46bhnowa-4c46bhnowa.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\46b2e8ks3d-{0}-m208mdywpp-m208mdywpp.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\ie0831wl9l-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\njxr29iosz-{0}-c16azd29hi-c16azd29hi.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\d7f0eov8ej-{0}-y6rg4b3x6v-y6rg4b3x6v.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\ft8zahocp5-{0}-sadu123dgb-sadu123dgb.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\bht3h599mp-{0}-txzvrzdjud-txzvrzdjud.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\m5w143ysu4-{0}-9uhkjg7c0z-9uhkjg7c0z.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\n9hg2xoxvf-{0}-dwi3296m1f-dwi3296m1f.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\vtceeyirzr-{0}-mehrerc1h8-mehrerc1h8.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\jxhv1z2w0j-{0}-x4gpgm8xur-x4gpgm8xur.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\ao4s9sxbqe-{0}-tvc0hfuj4h-tvc0hfuj4h.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\jq3oal32a6-{0}-ahni5dfpyu-ahni5dfpyu.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\e9peit2fzu-{0}-au36mxjwg4-au36mxjwg4.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\wt5e38ft1v-{0}-s3pkaz6k1l-s3pkaz6k1l.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\qctabe828c-{0}-ec0hkplic4-ec0hkplic4.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\xtrun6pylc-{0}-4lxohzkqks-4lxohzkqks.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\vl45epb0t3-{0}-4psbhga2sl-4psbhga2sl.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\gsnyxjucs5-{0}-t9d81ukaho-t9d81ukaho.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\uhgctzk784-{0}-exp22ou21e-exp22ou21e.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\x2wmynh8s1-{0}-mgu7zbyd2h-mgu7zbyd2h.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\p2psrojoxl-{0}-ir74zsjit1-ir74zsjit1.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\k8831ii7ro-{0}-h0a5vmvtwy-h0a5vmvtwy.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\2hbtvpr5ci-{0}-j7hahvgyzd-j7hahvgyzd.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\k3629ov4zw-{0}-9p1l5ok7ze-9p1l5ok7ze.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\compressed\bshqdals3a-{0}-6d2fbgxhne-6d2fbgxhne.gz
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto .A63FD04D.Up2Date
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\refint\Projeto Bibliotec MVC tarde.dll
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.pdb
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.genruntimeconfig.cache
+C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\obj\Debug\net10.0\ref\Projeto Bibliotec MVC tarde.dll

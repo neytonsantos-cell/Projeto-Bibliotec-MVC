@@ -19,8 +19,8 @@ public class UsuarioController : Controller
     private readonly IPasswordHasher<Usuario> _passwordHasher;
 
     public UsuarioController(
-        AppDbContext context, 
-        IWebHostEnvironment environment, 
+        AppDbContext context,
+        IWebHostEnvironment environment,
         IPasswordHasher<Usuario> passwordHasher)
     {
         _context = context;
@@ -52,23 +52,23 @@ public class UsuarioController : Controller
     [HttpPost]
     public async Task<IActionResult> Cadastrar(CadastrarUsuarioViewModel model)
     {
-        if(model.TipoUsuario != "Aluno" && model.TipoUsuario != "Administrador")
+        if (model.TipoUsuario != "Aluno" && model.TipoUsuario != "Administrador")
         {
             ModelState.AddModelError("TipoUsuario", "Tipo de usuário inválido.");
         }
 
         bool emailExiste = await _context.Usuario.AnyAsync(u => u.Email == model.Email);
 
-        if(emailExiste)
+        if (emailExiste)
         {
             ModelState.AddModelError("Email", "Este e-mail já está cadastrado.");
         }
 
         // valida campos específicos de aluno
-        if(model.TipoUsuario == "Aluno")
+        if (model.TipoUsuario == "Aluno")
         {
             // valida se o campo está vazio ou se possui espaços em branco
-            if(string.IsNullOrWhiteSpace(model.Matricula))
+            if (string.IsNullOrWhiteSpace(model.Matricula))
             {
                 ModelState.AddModelError("Matricula", "Informe a matrícula.");
             }
@@ -76,13 +76,13 @@ public class UsuarioController : Controller
             {
                 bool matriculaExiste = await _context.Aluno.AnyAsync(a => a.Matricula == model.Matricula);
 
-                if(matriculaExiste)
+                if (matriculaExiste)
                 {
                     ModelState.AddModelError("Matricula", "Esta matrícula já está cadastrada.");
                 }
             }
 
-            if(!model.DataNascimento.HasValue)
+            if (!model.DataNascimento.HasValue)
             {
                 ModelState.AddModelError("DataNascimento", "Informe a data de nascimento.");
             }
@@ -93,10 +93,112 @@ public class UsuarioController : Controller
 
             bool cursoExiste = await _context.Curso.AnyAsync(c => c.IdCurso == model.IdCurso);
 
-            if(!cursoExiste)
+            if (!cursoExiste)
             {
                 ModelState.AddModelError("IdCurso", "Selecione um curso válido.");
             }
         }
+        //Valida os campos específicos do ADM
+        if (model.TipoUsuario == "Administrador")
+        {
+            if (string.IsNullOrWhiteSpace(model.NIF))
+            {
+                ModelState.AddModelError("NIF", "Informe o NIF.");
+            }
+            else
+            {
+                bool nifExiste = await _context.Administrador.AnyAsync(a => a.NIF == model.NIF);
+                if (nifExiste)
+                {
+                    ModelState.AddModelError("NIF", "Este NIF já está cadastrado.");
+                }
+            }
+        }
+        //Verifica a extensão da foto
+        if (model.Foto != null)
+        {
+            // obtem a extensão do arquivo e converte para letras minusculas
+            var extensao = Path.GetExtension(model.Foto.FileName).ToLower();
+            string[] extensoesPermitidas = { ".jpg", ".jpeg", ".png", ".webp" };
+            //Verifica se a extensão do arquivo está entre as permitidas
+            if (!extensoesPermitidas.Contains(extensao))
+            {
+                ModelState.AddModelError("Foto", "Formato de imagem inválido.");
+            }
+        }
+        if (!ModelState.IsValid)
+        {
+            // temos que carregar os cursos novamente pois o viewbag não mantem os dados entre as requisições
+            // para preencher o dropdown 
+            await CarregarCursos();
+            return View(model);
+        }
+        Usuario usuario = new Usuario
+        {
+            Nome = model.Nome,
+            Email = model.Email,
+            DataCadastro = DateTime.Now,
+            Excluido = false
+        };
+        //Gera o hash da senha
+        usuario.Senha = _passwordHasher.HashPassword(usuario, model.Senha);
+        if (model.Foto != null)
+        {
+            // wwwroot/imgs/usuarios
+            // Define a pasta omde as fotos serão armazenadas
+            // _environment.WebRootPath: retorna o caminho da pasta wwwroot
+            // Path.Combine(): combina as partes do caminho, utilizando separadores do sistema operacional
+            // "imgs", "usuarios": são as subpastas onde as imagens serão armazenadas
+            var pasta = Path.Combine(_environment.WebRootPath, "imgs", "usuarios");
+            // Cria a pasta se ela não existir
+            Directory.CreateDirectory(pasta);
+            // Obtem a extensão da imagem que já validamos
+            var extensao = Path.GetExtension(model.Foto.FileName).ToLower();
+            var nomeArquivo = Guid.NewGuid().ToString() + extensao;
+            /// Monta o caminho completo do arquivo
+            var caminho = Path.Combine(pasta, nomeArquivo);
+            // Salva a imagem
+            // FileStream(): classe utilizada para manipular arquivos
+            // FileMode.Create: cria um novo arquivo ou substitui um arquivo existente
+            using (var stream = new FileStream(caminho, FileMode.Create))
+            {
+                // CopyToAsync(stream): copia os dados do arquivo para o stream
+
+                await model.Foto.CopyToAsync(stream);
+            }
+            //Define o caminho da foto no banco de dados
+            usuario.CaminhoFoto = "/imgs/usuarios/" + nomeArquivo;
+        }
+        //adiciona o susuáio ao contexto
+        _context.Usuario.Add(usuario);
+
+        //Cria o registro especifico do aluno
+        if (model.TipoUsuario == "Aluno")
+        {
+            Aluno aluno = new Aluno
+            {
+                IdAlunoNavigation = usuario,
+                Matricula = model.Matricula!,
+                Celular = model.Celular,
+                DataNascimento = model.DataNascimento!.Value,
+                IdCurso = model.IdCurso!.Value,
+                EmailVerificado = false
+
+            };
+            _context.Aluno.Add(aluno);
+        }
+        if (model.TipoUsuario == "Admistrador")
+        {
+            Administrador administrador = new Administrador
+            {
+                IdAdministradorNavigation = usuario,
+                NIF = model.NIF!,
+                NivelAcesso = 1
+            };
+            _context.Administrador.Add(administrador);
+        }
+        await _context.SaveChangesAsync();
+        TempData["Sucesso"] = "Usuário cadastrado com sucesso!";
+        return RedirectToAction("Index");
     }
 }

@@ -17,55 +17,60 @@ build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.TargetFrameworkIdentifier = .NETCoreApp
 build_property.TargetFrameworkVersion = v10.0
+build_property.EntryPointFilePath = 
 build_property.RootNamespace = Projeto_Bibliotec_MVC_tarde
 build_property.RootNamespace = Projeto_Bibliotec_MVC_tarde
-build_property.ProjectDir = C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\
+build_property.ProjectDir = C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
-build_property.RazorLangVersion = 9.0
+build_property.RazorLangVersion = 10.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde
+build_property.MSBuildProjectDirectory = C:\Users\22575165830\Documents\Prof\aulas_2DT-26\Projeto-BibliotecMVC-Tarde
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/Senaisp/Desktop/Projeto Bibliotec MVC tarde/Views/Home/Index.cshtml]
+[C:/Users/22575165830/Documents/Prof/aulas_2DT-26/Projeto-BibliotecMVC-Tarde/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Senaisp/Desktop/Projeto Bibliotec MVC tarde/Views/Livro/ListagemAdministrador.cshtml]
+[C:/Users/22575165830/Documents/Prof/aulas_2DT-26/Projeto-BibliotecMVC-Tarde/Views/Livro/ListagemAdministrador.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGl2cm9cTGlzdGFnZW1BZG1pbmlzdHJhZG9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Senaisp/Desktop/Projeto Bibliotec MVC tarde/Views/Login/AcessoNegado.cshtml]
+[C:/Users/22575165830/Documents/Prof/aulas_2DT-26/Projeto-BibliotecMVC-Tarde/Views/Login/AcessoNegado.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cQWNlc3NvTmVnYWRvLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Senaisp/Desktop/Projeto Bibliotec MVC tarde/Views/Login/Index.cshtml]
+[C:/Users/22575165830/Documents/Prof/aulas_2DT-26/Projeto-BibliotecMVC-Tarde/Views/Login/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Senaisp/Desktop/Projeto Bibliotec MVC tarde/Views/Shared/Error.cshtml]
+[C:/Users/22575165830/Documents/Prof/aulas_2DT-26/Projeto-BibliotecMVC-Tarde/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Senaisp/Desktop/Projeto Bibliotec MVC tarde/Views/Shared/_Layout.cshtml]
+[C:/Users/22575165830/Documents/Prof/aulas_2DT-26/Projeto-BibliotecMVC-Tarde/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Senaisp/Desktop/Projeto Bibliotec MVC tarde/Views/Shared/_MenuLateral.cshtml]
+[C:/Users/22575165830/Documents/Prof/aulas_2DT-26/Projeto-BibliotecMVC-Tarde/Views/Shared/_MenuLateral.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9NZW51TGF0ZXJhbC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Senaisp/Desktop/Projeto Bibliotec MVC tarde/Views/Usuario/Cadastrar.cshtml]
+[C:/Users/22575165830/Documents/Prof/aulas_2DT-26/Projeto-BibliotecMVC-Tarde/Views/Usuario/Cadastrar.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xDYWRhc3RyYXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Senaisp/Desktop/Projeto Bibliotec MVC tarde/Views/_ViewImports.cshtml]
+[C:/Users/22575165830/Documents/Prof/aulas_2DT-26/Projeto-BibliotecMVC-Tarde/Views/Usuario/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/22575165830/Documents/Prof/aulas_2DT-26/Projeto-BibliotecMVC-Tarde/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Senaisp/Desktop/Projeto Bibliotec MVC tarde/Views/_ViewStart.cshtml]
+[C:/Users/22575165830/Documents/Prof/aulas_2DT-26/Projeto-BibliotecMVC-Tarde/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
